@@ -1,0 +1,15 @@
+schema: spec-driven
+
+context: |
+  这是一个实验性质的仓库，用于测试 OpenSpec GitHub Agent。
+  
+  Tech stack: Node.js, TypeScript
+  Package manager: npm
+
+rules:
+  specs:
+    - 需求要明确输入输出
+    - 考虑边界情况
+  tasks:
+    - 每个任务要可测试
+    - 任务粒度适中（30分钟内可完成）
